@@ -9,7 +9,7 @@ export class Selectorsproducts {
     
     getItemLocator(dataAsin: string) {
         
-        return this.page.locator(`xpath=//div[@data-asin="${dataAsin}"]/div/div/span/div/div/div/div/div/div/div/span/div/span/span/button`);
+        return this.page.locator(`xpath=//div[@data-asin="${dataAsin}"]/div/div/span/div/div/div/div/div/div/div/div/div/form/div/div/span/div/span/span/button`);
 
         
     }

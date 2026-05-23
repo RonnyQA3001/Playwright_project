@@ -41,7 +41,6 @@ export class itemsPage {
         await this.continuebtn.click()
         await this.passwordtxt.fill(credentials.password)
         await this.accessbtn.click()
-
     }
 
     //With search item we will be able to search for each item correctly and add it to the shopping cart. 
