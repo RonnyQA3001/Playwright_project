@@ -3,3 +3,10 @@ node_modules/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+/.env
+*.env
+/allure-results/
+/allure-report/
+credentials.json
+nul
+package-lock.json

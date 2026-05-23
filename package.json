@@ -2,11 +2,25 @@
   "name": "amazon-test",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": {},
-  "keywords": [],
-  "author": "",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "allure:generate": "allure generate allure-results --clean",
+    "allure:open": "allure open allure-report"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "e2e",
+    "amazon"
+  ],
+  "author": "Ronny Rodriguez",
   "license": "ISC",
-  "description": "",
+  "description": "E2E test automation for Amazon shopping cart functionality using Playwright",
   "devDependencies": {
     "@playwright/test": "^1.46.0",
     "@types/node": "^22.2.0",

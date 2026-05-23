@@ -38,10 +38,5 @@ test('Amazon Page', async ({ page }) => {
     await itemspage.deleteitems()
   })
 
-
-  page.pause()
-
-
-
 });
 
